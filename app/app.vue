@@ -6,43 +6,19 @@
       <Skills :languagePortuguese="languagePortuguese"/>
       <Projects :languagePortuguese="languagePortuguese"/>
     </div>
-    <!-- <Footer :languagePortuguese="languagePortuguese" :updateLanguage="() => languagePortuguese=!languagePortuguese"/> -->
+    <Footer :languagePortuguese="languagePortuguese" :updateLanguage="() => languagePortuguese=!languagePortuguese"/>
 
     <!-- absolute -->
-      <!-- <img class="app-circle-img" src="@/assets/circle.svg" alt="">
-      <img class="app-circle-img-2" src="@/assets/circle2.svg" alt=""> -->
+      <img class="app-circle-img" src="/img/circle.svg" alt="">
+      <img class="app-circle-img-2" src="/img/circle2.svg" alt="">
   </div>
 </template>
 
 <script setup lang="ts">
-//import Introduction from './components/Introduction.vue';
-//import Header from './components/Header.vue';
-//import Skills from './components/Skills.vue';
-//import Projects from './components/Projects.vue';
-//import Footer from './components/Footer.vue';
-
 const languagePortuguese = ref(true);
 onMounted(() => {
   languagePortuguese.value = navigator.language == 'pt-BR'
 })
-
-// export default {
-//   name: 'App',
-//   components: {
-//     //Introduction,
-//     //Header,
-//     //Skills,
-//     //Projects,
-//     //Footer
-//   },
-//   data(){
-//     return{
-//       languagePortuguese: true
-//     }
-//   }, mounted() {
-//     this.languagePortuguese = (navigator.language || navigator.userLanguage) == 'pt-BR'
-//   }
-// }
 </script>
 
 <style>
