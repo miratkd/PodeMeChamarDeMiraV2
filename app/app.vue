@@ -35,7 +35,6 @@ export default {
       languagePortuguese: true
     }
   }, mounted() {
-    console.log(this.languagePortuguese)
     this.languagePortuguese = (navigator.language || navigator.userLanguage) == 'pt-BR'
   }
 }

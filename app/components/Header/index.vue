@@ -2,8 +2,8 @@
     <div class="header-container">
         <p class="header-name-text">LucasMira</p>
         <div class="header-icons-container">
-            <img v-if="!languagePortuguese" @click="updateLanguage" class="header-ptbr-icon" src="/img/pt-br.avif" title="Trocar texto para Português" alt="Trocar texto para Português">
-            <img v-else class="header-ptbr-icon" @click="updateLanguage" src="/img/usaicon.jpeg" title="Change text to English" alt="Change text to English">
+            <img v-if="!languagePortuguese" @click="updateLanguage()" class="header-ptbr-icon" src="/img/pt-br.avif" title="Trocar texto para Português" alt="Trocar texto para Português">
+            <img v-else class="header-ptbr-icon" @click="updateLanguage()" src="/img/usaicon.jpeg" title="Change text to English" alt="Change text to English">
             <a href="https://www.codewars.com/users/miratkd" target="_blank">
                 <img class="header-icon" src="/img/codeWars.png" alt="CodeWars">
             </a>
@@ -17,11 +17,14 @@
     </div>
 </template>
 
-<script>
-export default {
-    name: 'HeaderComponet',
-    props:['languagePortuguese', 'updateLanguage']
-}
+<script setup lang="ts">
+const props = defineProps({
+    languagePortuguese: Boolean,
+    updateLanguage: {
+        type: Function,
+        required: true
+    }
+})
 </script>
 
 <style scoped>
