@@ -4,7 +4,7 @@
       <Header :languagePortuguese="languagePortuguese" :updateLanguage="() => languagePortuguese=!languagePortuguese" />
       <Introduction :languagePortuguese="languagePortuguese"/>
       <Skills :languagePortuguese="languagePortuguese"/>
-      <!-- <Projects :languagePortuguese="languagePortuguese"/> -->
+      <Projects :languagePortuguese="languagePortuguese"/>
     </div>
     <!-- <Footer :languagePortuguese="languagePortuguese" :updateLanguage="() => languagePortuguese=!languagePortuguese"/> -->
 
