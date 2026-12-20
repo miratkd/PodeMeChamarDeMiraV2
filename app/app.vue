@@ -14,30 +14,35 @@
   </div>
 </template>
 
-<script>
+<script setup lang="ts">
 //import Introduction from './components/Introduction.vue';
 //import Header from './components/Header.vue';
 //import Skills from './components/Skills.vue';
 //import Projects from './components/Projects.vue';
 //import Footer from './components/Footer.vue';
 
-export default {
-  name: 'App',
-  components: {
-    //Introduction,
-    //Header,
-    //Skills,
-    //Projects,
-    //Footer
-  },
-  data(){
-    return{
-      languagePortuguese: true
-    }
-  }, mounted() {
-    this.languagePortuguese = (navigator.language || navigator.userLanguage) == 'pt-BR'
-  }
-}
+const languagePortuguese = ref(true);
+onMounted(() => {
+  languagePortuguese.value = navigator.language == 'pt-BR'
+})
+
+// export default {
+//   name: 'App',
+//   components: {
+//     //Introduction,
+//     //Header,
+//     //Skills,
+//     //Projects,
+//     //Footer
+//   },
+//   data(){
+//     return{
+//       languagePortuguese: true
+//     }
+//   }, mounted() {
+//     this.languagePortuguese = (navigator.language || navigator.userLanguage) == 'pt-BR'
+//   }
+// }
 </script>
 
 <style>
