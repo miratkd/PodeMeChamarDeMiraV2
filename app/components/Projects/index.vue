@@ -8,7 +8,7 @@
             </select>
         </div>
         <div class="projects-grid-container">
-            <!-- <ProjectCard v-for="project in showList" :languagePortuguese="languagePortuguese" :key="project.name" :project="project" /> -->
+            <ProjectCard v-for="project in showList" :languagePortuguese="languagePortuguese" :key="project.name" :project="project" />
         </div>
     </div>
 </template>
