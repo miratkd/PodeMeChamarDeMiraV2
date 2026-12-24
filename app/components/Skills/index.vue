@@ -3,14 +3,14 @@
         <div class="skills-row">
             <div class="skill-cell">
                 <h3>HTML/CSS</h3>
-                <p>4 {{ languagePortuguese ? 'anos de experiência' : 'Years of experience' }}</p>
+                <p>5 {{ languagePortuguese ? 'anos de experiência' : 'Years of experience' }}</p>
             </div>
             <div class="skill-cell">
                 <h3>JavaScript/TypeScript</h3>
-                <p>4 {{ languagePortuguese ? 'anos de experiência' : 'Years of experience' }}</p></div>
+                <p>5 {{ languagePortuguese ? 'anos de experiência' : 'Years of experience' }}</p></div>
             <div class="skill-cell">
                 <h3>Vue.JS</h3>
-                <p>4 {{ languagePortuguese ? 'anos de experiência' : 'Years of experience' }}</p></div>
+                <p>5 {{ languagePortuguese ? 'anos de experiência' : 'Years of experience' }}</p></div>
         </div>
         <div class="skills-row">
             <div class="skill-cell">

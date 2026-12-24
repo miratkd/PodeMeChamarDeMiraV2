@@ -25,8 +25,8 @@
     const props = defineProps({
         languagePortuguese: Boolean
     })
-    const textBR = 'Desenvolvedor Full-Stack buscando sempre uma nova oportunidade de crescer. Fui exposto à tecnologia desde muito cedo, acredito que esse seja o motivo pelo qual código sempre foi algo tão natural para min. Programação tem sido o meu foco nos últimos 5 anos da minha vida, e espero que continue sendo pelos próximos 50.'
-    const textUS = 'Full-Stack Developer always looking for a new opportunity to grow. I was exposed to technology from a very early age, I believe this is why coding has always so naturally to me. Programming has been my focus for the last 5 years of my life, and I hope it will continue to be for the next 50.'
+    const textBR = 'Desenvolvedor Full-Stack buscando sempre uma nova oportunidade de crescer. Fui exposto à tecnologia desde muito cedo, acredito que esse seja o motivo pelo qual código sempre foi algo tão natural para min. Programação tem sido o meu foco nos últimos 6 anos da minha vida, e espero que continue sendo pelos próximos 60.'
+    const textUS = 'Full-Stack Developer always looking for a new opportunity to grow. I was exposed to technology from a very early age, I believe this is why coding has always so naturally to me. Programming has been my focus for the last 6 years of my life, and I hope it will continue to be for the next 60.'
 </script>
 
 <style scoped>

@@ -25,10 +25,6 @@ const props = defineProps({
         required: true
     }
 })
-
-onMounted(() => {
-    console.log('Header mounted', props.languagePortuguese);
-});
 </script>
 
 <style scoped>
