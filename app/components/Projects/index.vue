@@ -3,19 +3,26 @@
         <div class="projects-title-container">
             <h1>{{languagePortuguese ? 'Projetos' : 'Projects'}}</h1>
             <select v-model="selectedSkill" class="projects-filter">
-                <option :value="null">Todos</option>
+                <option :value="null">{{languagePortuguese ? 'Todos' : 'All'}}</option>
                 <option v-for="skill in skills" :key="skill" :value="skill">{{ skill }}</option>
             </select>
         </div>
         <div class="projects-grid-container">
             <ProjectCard v-for="project in showList" :languagePortuguese="languagePortuguese" :key="project.name" :project="project" />
         </div>
+        <div class="projects-see-more-link-container">
+           <NuxtLink to="/works" v-if="compact" class="projects-see-more-link">{{ languagePortuguese ? 'Ver Mais' : 'See More' }}</NuxtLink> 
+        </div>
     </div>
 </template>
 
 <script setup lang="ts">
 const props = defineProps({
-    languagePortuguese: Boolean
+    languagePortuguese: Boolean,
+    compact: {
+        type: Boolean,
+        default: false
+    }
 })
 
 const selectedSkill = ref<string | null>(null)
@@ -141,8 +148,10 @@ const projectsList = ref([
 ])
 
 const showList = computed(() => {
-    if (!selectedSkill.value) return projectsList.value
-    return projectsList.value.filter(value => value.skills.includes(selectedSkill.value!))
+    let resp = projectsList.value
+    if(selectedSkill.value) resp = resp.filter(value => value.skills.includes(selectedSkill.value!))
+    if(props.compact) resp = resp.slice(0, 4)
+    return resp
 })
 </script>
 
@@ -170,9 +179,24 @@ const showList = computed(() => {
     font-family: 'Space Grotesk';
     font-size: 1.3em;
     cursor: pointer;
+    z-index: 1;
 }
 .projects-filter:focus{
     outline: none;
+}
+.projects-see-more-link-container{
+    margin-top: 3vh;
+    display: flex;
+    justify-content: end;
+}
+.projects-see-more-link{
+    border-bottom: #4EE1A0 0.2em solid;
+    text-decoration: none;
+    width: fit-content;
+    cursor: pointer;
+    font-family: 'Space Grotesk';
+    font-size: 2em;
+    color: white;
 }
 
 @media screen and (max-width: 850px) {

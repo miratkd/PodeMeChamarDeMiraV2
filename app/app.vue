@@ -1,35 +1,20 @@
 <template>
   <div>
-    <div class="content-container">
-      <Header :languagePortuguese="languagePortuguese" :updateLanguage="() => languagePortuguese=!languagePortuguese" />
-      <Introduction :languagePortuguese="languagePortuguese"/>
-      <Skills :languagePortuguese="languagePortuguese"/>
-      <Projects :languagePortuguese="languagePortuguese"/>
-    </div>
-    <Footer :languagePortuguese="languagePortuguese" :updateLanguage="() => languagePortuguese=!languagePortuguese"/>
-
+    <NuxtPage />
     <!-- absolute -->
-      <img class="app-circle-img" src="/img/circle.svg" alt="">
-      <img class="app-circle-img-2" src="/img/circle2.svg" alt="">
+    <img class="app-circle-img" src="/img/circle.svg" alt="">
+    <img class="app-circle-img-2" src="/img/circle2.svg" alt="">
   </div>
 </template>
-
-<script setup lang="ts">
-const languagePortuguese = ref(true);
-onMounted(() => {
-  languagePortuguese.value = navigator.language == 'pt-BR'
-})
-</script>
-
 <style>
 body {
   background: #151515;
   margin: 0;
   color: white;
   font-size: 1vw;
-  
 }
-.content-container{
+
+.content-container {
   padding: 0 10vw;
 }
 
@@ -49,7 +34,6 @@ h6 {
   font-family: 'Space Grotesk';
   margin: 0;
   font-size: 2em;
-
 }
 
 p {
@@ -71,40 +55,48 @@ p {
   top: 110vh;
   width: 18em;
 }
+
 @media screen and (max-width: 850px) {
-  body{
+  body {
     font-size: 1.5vw;
   }
-  .content-container{
+
+  .content-container {
     padding: 0;
   }
-  .app-circle-img{
+
+  .app-circle-img {
     width: 20em;
     top: 8vh;
   }
+
   .app-circle-img-2 {
     top: 70vh;
   }
 }
+
 @media screen and (max-width: 450px) {
   .app-circle-img {
     top: 20vh;
     width: 22em;
     left: -20%;
   }
-  body{
+
+  body {
     font-size: 2.5vw;
   }
+
   h1 {
     font-size: 3em;
   }
+
   .app-circle-img-2 {
     top: 110vh;
     width: 12em;
   }
+
   p {
     font-size: 1.5em;
   }
 }
 </style>
-
