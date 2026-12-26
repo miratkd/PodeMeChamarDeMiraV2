@@ -1,6 +1,6 @@
 <template>
     <div class="header-container">
-        <p class="header-name-text">LucasMira</p>
+        <p class="header-name-text" @click="$router.push('/')">LucasMira</p>
         <div class="header-icons-container">
             <img v-if="!props.languagePortuguese" @click="updateLanguage()" class="header-ptbr-icon" src="/img/pt-br.avif" title="Trocar texto para Português" alt="Trocar texto para Português">
             <img v-else class="header-ptbr-icon" @click="updateLanguage()" src="/img/usaicon.jpeg" title="Change text to English" alt="Change text to English">
@@ -41,6 +41,7 @@ const props = defineProps({
 .header-name-text {
     font-weight: 700;
     font-size: 2.3em;
+    cursor: pointer;
 }
 
 .header-icons-container {

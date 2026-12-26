@@ -4,7 +4,7 @@
         <p class="footer-text">{{ languagePortuguese ? textBR : textUS }}</p>
         <div class="footer-contact-me-container"><ContactMe :languagePortuguese="languagePortuguese"/></div>
         <div class="footer-line">
-            <p class="footer-name-text">LucasMira</p>
+            <p class="footer-name-text" @click="$router.push('/')">LucasMira</p>
             <div class="footer-icons-container">
                 <img v-if="!languagePortuguese" @click="updateLanguage()" class="header-ptbr-icon" src="/img/pt-br.avif" title="Trocar texto para Português" alt="Trocar texto para Português">
                 <img v-else class="header-ptbr-icon" @click="updateLanguage()" src="/img/usaicon.jpeg" title="Change text to English" alt="Change text to English">
@@ -61,6 +61,7 @@ const textUS = "Did you like my profile? Do you think I'd fit your bill? Please 
 .footer-name-text{
     font-weight: 700;
     font-size: 2.3em;
+    cursor: pointer;
 }
 .footer-icons-container{
     display: flex;
