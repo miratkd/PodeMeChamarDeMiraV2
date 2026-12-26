@@ -44,17 +44,6 @@ const skills = ref([
 ])
 const projectsList = ref([
     {
-        name: 'Easy-Password',
-        img: '/img/EasyPassword.png',
-        descBR: 'Se você também está cansado do botão "esqueci a senha", de uma olhada nesse projeto, você vai achar interessante.',
-        descUS: "If you're also tired of the 'forgot password' button, take a look at this project, you'll find it interesting.",
-        skills: ['HTML/CSS', 'Typescript', 'Nuxt.Js', 'Vue.Js', 'Python', 'Django', 'REST', 'SQL/Postgresql', 'Figma', 'Cypress'],
-        projectLink: 'https://easy-password-v2.netlify.app/',
-        codeLinkFront: 'https://github.com/miratkd/easy-password-v2',
-        codeLinkBack: 'https://github.com/miratkd/EasyPasswordBackend',
-        docLinkBack: 'https://documenter.getpostman.com/view/13841210/2sA3kVn2ib'
-    },
-    {
         name: 'Audiphile',
         img: '/img/audiphile.png',
         descBR: 'Um site para mostrar a importância de uma interface na hora de vender alguma coisa.',
@@ -65,17 +54,6 @@ const projectsList = ref([
         codeLinkBack: null
     },
     {
-        name: 'My-link',
-        img: '/img/myLink.png',
-        descBR: 'É como o seu cartão de visita, mas para o século 21.',
-        descUS: "It's like your business card, but for the 21st century.",
-        skills: ['PHP', 'Laravel', 'MySQL', 'REST', 'HTML/CSS', 'Typescript', 'Nuxt.Js', 'Vue.Js', 'Figma', 'Cypress'],
-        codeLinkBack: 'https://github.com/miratkd/MyLinkBack',
-        docLinkBack: 'https://documenter.getpostman.com/view/13841210/2sA3rwNaFV',
-        projectLink: 'https://my-link-lm.netlify.app/',
-        codeLinkFront: 'https://github.com/miratkd/MyLink-front',
-    },
-    {
         name: 'Arch',
         img: '/img/arch.png',
         descBR: 'Um projeto voltado para estética, beleza e minimalismo. Meus professores de arte ficariam orgulhosos.',
@@ -84,6 +62,27 @@ const projectsList = ref([
         projectLink: 'https://arch-lm.netlify.app/',
         codeLinkFront: 'https://github.com/miratkd/Art-Studio?tab=readme-ov-file',
         codeLinkBack: null
+    },
+    {
+        name: 'Connect-Four',
+        img: '/img/connect-four.png',
+        descBR: 'Lembra de passar horas jogando connect four quando era criança? Não? Nem eu...',
+        descUS: 'Remember spending hours playing "connect four" when you were a kid? No? Me neither...',
+        skills: ['HTML/CSS', 'Typescript', 'Nuxt.Js', 'Vue.Js', 'Figma', 'Cypress'],
+        projectLink: 'https://connect-four-v2.netlify.app/',
+        codeLinkFront: 'https://github.com/miratkd/connect-four-v2',
+        codeLinkBack: null
+    },
+    {
+        name: 'Easy-Password',
+        img: '/img/EasyPassword.png',
+        descBR: 'Se você também está cansado do botão "esqueci a senha", de uma olhada nesse projeto, você vai achar interessante.',
+        descUS: "If you're also tired of the 'forgot password' button, take a look at this project, you'll find it interesting.",
+        skills: ['HTML/CSS', 'Typescript', 'Nuxt.Js', 'Vue.Js', 'Python', 'Django', 'REST', 'SQL/Postgresql', 'Figma', 'Cypress'],
+        // projectLink: 'https://easy-password-v2.netlify.app/',
+        codeLinkFront: 'https://github.com/miratkd/easy-password-v2',
+        codeLinkBack: 'https://github.com/miratkd/EasyPasswordBackend',
+        docLinkBack: 'https://documenter.getpostman.com/view/13841210/2sA3kVn2ib'
     },
     {
         name: 'HangMan',
@@ -97,14 +96,15 @@ const projectsList = ref([
         docLinkBack: 'https://documenter.getpostman.com/view/13841210/2sA3kUG2Es',
     },
     {
-        name: 'Connect-Four',
-        img: '/img/connect-four.png',
-        descBR: 'Lembra de passar horas jogando connect four quando era criança? Não? Nem eu...',
-        descUS: 'Remember spending hours playing "connect four" when you were a kid? No? Me neither...',
-        skills: ['HTML/CSS', 'Typescript', 'Nuxt.Js', 'Vue.Js', 'Figma', 'Cypress'],
-        projectLink: 'https://connect-four-v2.netlify.app/',
-        codeLinkFront: 'https://github.com/miratkd/connect-four-v2',
-        codeLinkBack: null
+        name: 'My-link',
+        img: '/img/myLink.png',
+        descBR: 'É como o seu cartão de visita, mas para o século 21.',
+        descUS: "It's like your business card, but for the 21st century.",
+        skills: ['PHP', 'Laravel', 'MySQL', 'REST', 'HTML/CSS', 'Typescript', 'Nuxt.Js', 'Vue.Js', 'Figma', 'Cypress'],
+        codeLinkBack: 'https://github.com/miratkd/MyLinkBack',
+        docLinkBack: 'https://documenter.getpostman.com/view/13841210/2sA3rwNaFV',
+        // projectLink: 'https://my-link-lm.netlify.app/',
+        codeLinkFront: 'https://github.com/miratkd/MyLink-front',
     },
     {
         name: 'Club da Cotação',
